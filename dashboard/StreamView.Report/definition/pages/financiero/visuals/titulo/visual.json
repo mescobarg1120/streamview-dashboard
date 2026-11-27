@@ -42,7 +42,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "¿Qué películas retornan más que su inversión?",
+                    "value": "¿Qué películas con datos financieros retornan más que su inversión, por género?",
                     "textStyle": {
                       "fontSize": "9pt",
                       "fontStyle": "italic",
