@@ -247,8 +247,8 @@ table Medidas
 			    IF (
 			        ISBLANK ( Media ),
 			        "Evolución acumulada del catálogo",
-			        IF ( CV < 0.1, "Crecimiento lineal y estable: ~", "Crecimiento irregular: en promedio ~" )
-			            & SUBSTITUTE ( FORMAT ( IF ( Media >= 1000, ROUND ( Media, -2 ), IF ( Media >= 100, ROUND ( Media, -1 ), ROUND ( Media, 0 ) ) ), "#,0" ), ",", "." ) & " títulos nuevos por año"
+			        IF ( CV < 0.1, "Volumen fijo por año: el extracto trae ~", "Volumen variable por año: el extracto trae en promedio ~" )
+			            & SUBSTITUTE ( FORMAT ( IF ( Media >= 1000, ROUND ( Media, -2 ), IF ( Media >= 100, ROUND ( Media, -1 ), ROUND ( Media, 0 ) ) ), "#,0" ), ",", "." ) & " títulos; no mide crecimiento real"
 			    )
 		displayFolder: 6. Títulos dinámicos
 		lineageTag: 6be68481-a17e-42e5-ab18-ec0a2daa8e38
